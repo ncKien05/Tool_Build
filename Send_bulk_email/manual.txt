@@ -1,0 +1,20 @@
+Tool hỗ trợ gửi email hàng loạt cho người dùng
+Thông tin người nhận sẽ được lưu trong file infor.csv (ĐỊnh dạng vui lòng đọc file để hiểu)
+
+Chuẩn bị môi trường:
+Vsual Studio Code hoặc IDE nào tương tự (Có thể cài đặt được python)
+Mật khẩu ứng dụng email{
+    Cách để có thể lấy mật khẩu ứng dụng gmail:
+    B1: Bật xác thực 2 bước trên gmail(Gmail -> Quản lý tài khoản -> Bảo mật và đăng nhập -> Bật xác thực 2 bước)
+    B2: Trở về và tìm kiếm "Mật khẩu ứng dụng" -> Tạo tên mật khẩu (Ví dụ 'tool gửi mail') -> 1 dãy chữ cái gồm 16 ký tự hiện ra (hãy copy lại)
+    B3: Mở file send_email.py lên và dán đoạn mã vừa copy vào đoạn SEND_PASSWORD (Dòng thứ 27 trong code)
+}
+Chỉnh sửa đoạn mã muốn gửi{
+    1. Chỉnh sửa tiêu đề : Tại dòng thứ 50 trong code 
+    2. Chỉnh sửa nội dung : Bắt đầu từ dòng thứ 52 trong code (Nội dung sử dụng html để viết, nếu không biết code gợi ý nên dùng AI để tạo nội dung theo ý mình với yêu cầu: "Nội dung ..... Viết nội dung trên thành 1 đoạn code HTML cho tôi, chỉ sử dụng các thẻ <p>,<b>,<i> để định dạng")
+}
+
+Cách thức hoạt động
+B1: Trỏ đến folder chứa đoạn code (Folder bao gồm cả 2 file infor.csv và send_email.py)
+B2: Chuột phải vào khoảng trống và chọn "Open in Terminal"
+B3: Nhập "python send_email.py"
