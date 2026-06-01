@@ -23,8 +23,8 @@ except Exception as n:
 def send_bulk_emails():
     SMTP_SERVER = "smtp.gmail.com"
     SMTP_PORT = 587
-    SENDER_EMAIL = 'vutaixd2004@gmail.com'  # Thay bằng email của bạn
-    SENDER_PASSWORD = 'acye wsfr jvkx zwmd' # Thay bằng mật khẩu ứng dụng gồm 16 ký tự
+    SENDER_EMAIL = 'YOUR_EMAIL'  # Thay bằng email của bạn
+    SENDER_PASSWORD = 'YOUR_CODE' # Thay bằng mật khẩu ứng dụng gồm 16 ký tự
 
     ATTACHMENT_PATH = None   # Nếu không có để là None
     
